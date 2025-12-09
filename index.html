@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trusted Community Banking & Mortgage Lender in Chicago, IL</title>
+
+    <link rel="stylesheet" href="login.css">
+
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css">
+
+    <!-- <script src="./script.js"></script> -->
+
+</head>
+<body>
+   <div class="login_page">
+    <header>
+        <div class="logo">
+            <img src="./Liberty-Bank-Logo-removebg-preview.png" alt="" width="400px" height="80px">
+        </div>
+        <div class="cancel">
+            <a href="./index.html"><i class='bx bx-x'></i></a>
+        </div>
+    </header>
+
+    <div class="form_container">
+        <h5 class="form_title">Sign In</h5>
+        <form  id="loginForm">
+            <div class="input_group">
+                <label for="text">Username</label> <br>
+                <input type="text" name="username" id="username" placeholder="Username" required>
+                <span class="username-error" id="username-error" style="display: none;">Incorrect username</span>
+            </div>
+
+            <div class="input_group">
+                <label for="password">Password</label> <br>
+                <input type="password" id="password" placeholder="password" required>
+                <span class="password-error" id="password-error" style="display: none;">Incorrect password</span>
+                  <!-- <span class="eye" onclick="myFunction()">
+                      <i id="hide1" class="fa-solid fa-eye" style="display: none;"></i>
+                      <i id="hide2" class='bx bx-low-vision'></i>
+                  </span> -->
+            </div>
+            
+
+            <p class="recover">
+                <a href="#">Forgot your password?</a>
+            </p>
+
+            <input type="submit" value="SIGN IN" id="signInButton" onclick="checkLogin()">
+                
+        </form>
+
+
+    <div class="login_footer1">
+
+    </div>
+
+    <div class="login_footer2">
+        <p>Copyright © 2013 Fiserv, Inc.</p>
+    </div>
+   </div>
+
+   <script src="./login.js"></script>
+</body>
+</html>

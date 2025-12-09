@@ -1,0 +1,135 @@
+* {
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+    list-style: none;
+}
+header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgb(255, 255, 255);
+    padding: 10px 12px;
+    border-bottom: 3px solid yellow;
+}
+.navlinks {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+.logo {
+    border: none;
+    font-size: 2rem;
+    font-weight: 600;
+    color: #fff;
+    background-color: rgb(252, 252, 252);
+    font-family: 'Times New Roman', Times, serif;
+}
+.navlinks li  {
+    color: rgb(0, 0, 0);
+    font-size: 0.8rem;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    border-right: 1px solid #fff;
+    padding-right: 2rem;
+}
+.navlinks a {
+    color: #000000;
+}
+.off li a {
+    color: #000000;
+    align-items: center;
+    text-align: center;
+}
+.off li .bx {
+    color: #000000;
+    font-size: 1.2rem;
+    align-items: center;
+    text-align: center;
+}
+.navlinks .bx {
+    font-size: 1.7rem;
+    color: #fff;
+    align-items: center;
+    text-align: center;
+}
+.letter {
+    background-color: rgba(3, 33, 98, 0.837);
+    position: absolute;
+    width: 100%;
+}
+.letter-content {
+    background-color: #fff;
+    margin: 2rem 1rem;
+    padding: 10px 30px;
+}
+.letter-content p {
+    font-weight: bold;
+    line-height: 2rem;
+    margin-bottom: 2rem;
+}
+.letter-content p a {
+    text-decoration: underline;
+}
+.close-letter {
+    padding: 8px 20%;
+    border: none;
+    background-color: rgb(5, 3, 77);
+    border-radius: 10px;
+    margin-top: 3rem;
+    margin-left: 4rem;
+}
+.close-letter  {
+    color: #fff;
+    font-weight: 600;
+}
+
+@media  (max-width: 455px) {
+    header {
+        display: flex;
+        justify-content: space-between;
+    }
+    header .nav-links {
+        display: none;
+    }
+    header .logo {
+        font-size: 1.2rem;
+    }
+    .dashboard_header {
+        display: none;
+    }
+}
+
+@media  (max-width: 385px) {
+    header {
+        display: flex;
+        justify-content: space-between;
+    }
+    header .nav-links {
+        display: none;
+    }
+    header .logo {
+        font-size: 1.2rem;
+    }
+    .dashboard_header {
+        display: none;
+    }
+}
+
+@media  (max-width: 375px) {
+    header {
+        display: flex;
+        justify-content: space-between;
+    }
+    header .nav-links {
+        display: none;
+    }
+    header .logo {
+        font-size: 1.2rem;
+    }
+    .dashboard_header {
+        display: none;
+    }
+}

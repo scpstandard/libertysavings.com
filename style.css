@@ -1,0 +1,438 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+.first_header {
+    position: fixed;
+    width: 100%;
+}
+header {
+    background-color: #003087;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 60px;
+}
+header #menu-icon {
+    display: none;
+    font-size: 3rem;
+    color: rgb(219, 166, 8);
+    cursor: pointer;
+}
+.navlinks {
+    display: flex;
+    gap: 2rem;
+}
+.navlinks a {
+    color: white;
+    font-size: 1.1rem;
+}
+.navlinks a:hover {
+    color: rgb(218, 161, 5);
+}
+.navlinks span {
+    color: rgb(218, 161, 5);
+    font-size: 1.2rem;
+}
+header .login_btn button {
+    background-color: rgb(218, 161, 5);
+    padding: 5px;
+    border: none;
+    border-radius: 5px;
+}
+header .login_btn button:hover {
+    background-color: rgb(125, 94, 8);
+}
+header .login_btn button a {
+    color: #000;
+    font-weight: bolder;
+}
+.second_header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+    background-color: white;
+}
+.second_header .nav_links {
+    display: flex;
+    gap: 3rem;
+}
+.second_header .nav_links .links {
+    display: flex;
+    gap: 3.5rem;
+}
+.second_header .nav_links .links a {
+    color: #000;
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+.second_header .nav_links .links a:hover {
+    color: #0e08b4;
+}
+.second_header .search_btn {
+    font-size: 2rem;
+    color: rgb(192, 142, 5);
+    align-items: center;
+    margin-right: 5rem;
+}
+.bigplans img {
+    width: 100%;
+    margin-top: 9rem;
+}
+.rate h2{
+    margin-top: 4rem;
+    padding-left: 7rem;
+    color: #003087;
+    font-size: 2.2rem;
+    margin-bottom: 1.8rem;
+}
+.rate p {
+    padding-left: 7rem;
+    font-size: 1.2rem;
+    width: 80%;
+    margin-bottom: 1.8rem;
+}
+.rate h3 {
+    padding-left: 7rem;
+    font-size: 1.2rem;
+    font-weight: bolder;
+    margin-bottom: 1.8rem;
+}
+.fixed_rate img {
+    width: 100%;
+}
+.comm h2 {
+    font-size: 2.5rem;
+    font-weight: bolder;
+    margin-top: 2rem;
+    text-align: center;
+    color: #04076e;
+    margin-bottom: 1.5rem;
+}
+.comm p {
+    font-size: 1.2rem;
+    text-align: center;
+    margin-bottom: 4rem;
+    width: 80%;
+    margin-left: 9rem;
+}
+.comm .commu {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 7rem;
+    margin-bottom: 5rem;
+}
+.comm .commu span:hover {
+    border: 1px solid rgb(221, 221, 221);
+    border-radius: 20px;
+    padding: 35px 30px;
+    background-color: rgba(255, 255, 255, 0.923);
+    box-shadow: 0 20px 35px rgba(0, 0, 1, 0.9);
+}
+.comm .commu span h4 {
+    text-align: center;
+    color: #0e08b4;
+    margin-top: 1.5rem;
+}
+.comm .commu span h4:hover {
+    color: #04076e;
+    cursor: pointer;
+}
+.customer img {
+    width: 100%;
+}
+.customer .cus1 {
+    margin-top: -0.3rem;
+}
+.customer .cus2 {
+    margin-top: -0.3rem;
+}
+.customer .cus4 {
+    margin-top: -0.3rem;
+}
+.customer .cus5 {
+    margin-top: -0.3rem;
+}
+.customer .cus10 {
+    margin-top: -0.3rem;
+}
+.location  {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 7rem;
+    align-items: center;
+    margin-bottom: 3rem;
+}
+.location .nav_links {
+    display: flex;
+    gap: 2rem;
+}
+.location .nav_links .links {
+    display: flex;
+    gap: 2rem;
+}
+.location .nav_links .links a {
+    font-size: 1.2rem;
+    font-weight: bolder;
+}
+.location .nav_links .links a:hover {
+    color:#04087a;
+}
+.location .nav_links .links span {
+    color: rgb(218, 161, 5);
+    font-size: 1.2rem;
+}
+.location .login_btn button {
+    background-color: rgb(218, 161, 5);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+}
+.location .login_btn button a {
+    font-weight: bolder;
+    color: black;
+}
+.location .login_btn button:hover {
+    background-color: rgb(125, 94, 8);
+}
+.contact img {
+    width: 100%;
+}
+
+
+@media  (max-width: 1200px) {
+    header {
+      padding: 0;
+    }
+}
+@media  (max-width: 1000px) {
+    header {
+      padding: 0;
+    }
+    .second_header .nav_links .links  {
+        gap: 1.5rem;
+    }
+}
+
+
+@media  (max-width: 455px) {
+    header #menu-icon {
+        display: grid;
+    } 
+    .logo {
+        padding-left: 1rem;
+    }
+
+    .navlinks {
+        display: grid;
+        grid-template-columns: auto;
+        margin: 0;
+        width: 100%;
+        position: absolute;
+        top: -1000px;
+        opacity: 0;
+        transition: all 0.5s ease;
+        height: 50vh;
+        z-index: -1;
+        background-color: rgb(229, 26, 26);
+        left: 1000px;
+        padding-left: 1rem;
+        padding-bottom: 1rem;
+    }
+    .navlinks.active {
+        background-color: rgba(7, 43, 163, 0.932);
+        top: 55px;
+        opacity: 1;
+        transition: all 0.5s ease;
+        height: 90vh;
+        font-size: 2rem;
+        left: 100px;
+        border-bottom-left-radius: 10px;
+        z-index: 1;
+        gap: 0;
+    }
+
+    .second_header {
+        display: none;
+    }
+    .rate h2 {
+        padding: 0;
+        text-align: center;
+    }
+    .rate p {
+        padding: 0;
+        text-align: center;
+        width: 100%;
+    }
+    .rate h3 {
+        padding: 0;
+        text-align: center;
+    }
+    .comm h2 {
+        padding: 0;
+        text-align: center;
+        font-size: 1.5rem;
+    }
+    .comm p {
+        padding: 0;
+        margin-left: 0;
+        width: 100%;
+    }
+    .comm .commu {
+        display: grid;
+        padding: 0 11.5rem;
+    }
+    .location {
+        display: none;
+    }
+}
+
+
+@media  (max-width: 385px) {
+    header #menu-icon {
+        display: grid;
+    } 
+    .logo {
+        padding-left: 1rem;
+    }
+
+    .navlinks {
+        display: grid;
+        grid-template-columns: auto;
+        margin: 0;
+        width: 100%;
+        position: absolute;
+        top: -1000px;
+        opacity: 0;
+        transition: all 0.5s ease;
+        height: 50vh;
+        z-index: -1;
+        background-color: rgb(229, 26, 26);
+        left: 1000px;
+        padding-left: 1rem;
+        padding-bottom: 1rem;
+    }
+    .navlinks.active {
+        background-color: rgba(7, 43, 163, 0.932);
+        top: 55px;
+        opacity: 1;
+        transition: all 0.5s ease;
+        height: 90vh;
+        font-size: 2rem;
+        left: 100px;
+        border-bottom-left-radius: 10px;
+        z-index: 1;
+        gap: 0;
+    }
+
+    .second_header {
+        display: none;
+    }
+    .rate h2 {
+        padding: 0;
+        text-align: center;
+    }
+    .rate p {
+        padding: 0;
+        text-align: center;
+        width: 100%;
+    }
+    .rate h3 {
+        padding: 0;
+        text-align: center;
+    }
+    .comm h2 {
+        padding: 0;
+        text-align: center;
+        font-size: 1.5rem;
+    }
+    .comm p {
+        padding: 0;
+        margin-left: 0;
+        width: 100%;
+    }
+    .comm .commu {
+        display: grid;
+        padding: 0 10rem;
+    }
+    .location {
+        display: none;
+    }
+}
+
+
+@media  (max-width: 375px) {
+    header #menu-icon {
+        display: grid;
+    } 
+    .logo {
+        padding-left: 1rem;
+    }
+
+    .navlinks {
+        display: grid;
+        grid-template-columns: auto;
+        margin: 0;
+        width: 100%;
+        position: absolute;
+        top: -1000px;
+        opacity: 0;
+        transition: all 0.5s ease;
+        height: 50vh;
+        z-index: -1;
+        background-color: rgb(229, 26, 26);
+        left: 1000px;
+        padding-left: 1rem;
+        padding-bottom: 1rem;
+    }
+    .navlinks.active {
+        background-color: rgba(7, 43, 163, 0.932);
+        top: 55px;
+        opacity: 1;
+        transition: all 0.5s ease;
+        height: 90vh;
+        font-size: 2rem;
+        left: 100px;
+        border-bottom-left-radius: 10px;
+        z-index: 1;
+        gap: 0;
+    }
+
+    .second_header {
+        display: none;
+    }
+    .rate h2 {
+        padding: 0;
+        text-align: center;
+    }
+    .rate p {
+        padding: 0;
+        text-align: center;
+        width: 100%;
+    }
+    .rate h3 {
+        padding: 0;
+        text-align: center;
+    }
+    .comm h2 {
+        padding: 0;
+        text-align: center;
+        font-size: 1.5rem;
+    }
+    .comm p {
+        padding: 0;
+        margin-left: 0;
+        width: 100%;
+    }
+    .comm .commu {
+        display: grid;
+        padding: 0 9rem;
+    }
+    .location {
+        display: none;
+    }
+}
